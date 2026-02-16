@@ -1,0 +1,49 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-zEGSgXwi.css",
+    "src": "resources/css/app.css",
+    "isEntry": true,
+    "name": "app",
+    "names": [
+      "app.css"
+    ]
+  },
+  "resources/fonts/THICCCBOI-Black.woff2": {
+    "file": "assets/THICCCBOI-Black-CEn4T2AX.woff2",
+    "src": "resources/fonts/THICCCBOI-Black.woff2"
+  },
+  "resources/fonts/THICCCBOI-Bold.woff2": {
+    "file": "assets/THICCCBOI-Bold-BFFcF9Op.woff2",
+    "src": "resources/fonts/THICCCBOI-Bold.woff2"
+  },
+  "resources/fonts/THICCCBOI-ExtraBold.woff2": {
+    "file": "assets/THICCCBOI-ExtraBold-lpTPixQS.woff2",
+    "src": "resources/fonts/THICCCBOI-ExtraBold.woff2"
+  },
+  "resources/fonts/THICCCBOI-Light.woff2": {
+    "file": "assets/THICCCBOI-Light-BjI54yEK.woff2",
+    "src": "resources/fonts/THICCCBOI-Light.woff2"
+  },
+  "resources/fonts/THICCCBOI-Medium.woff2": {
+    "file": "assets/THICCCBOI-Medium-CHrdlE1D.woff2",
+    "src": "resources/fonts/THICCCBOI-Medium.woff2"
+  },
+  "resources/fonts/THICCCBOI-Regular.woff2": {
+    "file": "assets/THICCCBOI-Regular-C0o4hlwu.woff2",
+    "src": "resources/fonts/THICCCBOI-Regular.woff2"
+  },
+  "resources/fonts/THICCCBOI-SemiBold.woff2": {
+    "file": "assets/THICCCBOI-SemiBold-BZ8tostq.woff2",
+    "src": "resources/fonts/THICCCBOI-SemiBold.woff2"
+  },
+  "resources/fonts/THICCCBOI-Thin.woff2": {
+    "file": "assets/THICCCBOI-Thin-CkF0oe_h.woff2",
+    "src": "resources/fonts/THICCCBOI-Thin.woff2"
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-Dt1sFffa.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
