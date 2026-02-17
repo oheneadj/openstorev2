@@ -13,7 +13,7 @@
                 <div class="form-control">
                     <label class="label"><span class="label-text font-bold">{{ __('Email Address') }}</span></label>
                     <label
-                        class="input input-bordered flex items-center gap-2 focus-within:outline-none focus-within:border-primary">
+                        class="input input-bordered flex items-center gap-2 focus-within:outline-none focus-within:border-brand-600">
                         <span class="icon-[tabler--mail] opacity-50"></span>
                         <input name="email" type="email" required autofocus placeholder="you@example.com"
                             class="grow" />
@@ -21,7 +21,8 @@
                 </div>
 
                 <div class="form-control mt-4">
-                    <button type="submit" class="btn btn-primary btn-lg w-full shadow-lg shadow-primary/30"
+                    <button type="submit"
+                        class="btn bg-brand-600 hover:bg-brand-700 text-white border-none btn-lg w-full shadow-lg shadow-brand-600/30"
                         data-test="email-password-reset-link-button">
                         {{ __('Email password reset link') }}
                     </button>
@@ -32,7 +33,7 @@
             <div class="text-center text-sm">
                 <span class="opacity-70">{{ __('Return to') }}</span>
                 <a href="{{ route('login') }}" wire:navigate
-                    class="link link-primary font-bold no-underline hover:underline ml-1">{{ __('Log in') }}</a>
+                    class="link text-brand-600 font-bold no-underline hover:underline ml-1">{{ __('Log in') }}</a>
             </div>
         </div>
     </div>

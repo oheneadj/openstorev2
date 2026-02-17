@@ -15,14 +15,16 @@
             <div class="flex flex-col items-center justify-between space-y-4">
                 <form method="POST" action="{{ route('verification.send') }}" class="w-full">
                     @csrf
-                    <button type="submit" class="btn btn-primary btn-lg w-full shadow-lg shadow-primary/30">
+                    <button type="submit"
+                        class="btn bg-brand-600 hover:bg-brand-700 text-white border-none btn-lg w-full shadow-lg shadow-brand-600/30">
                         {{ __('Resend verification email') }}
                     </button>
                 </form>
 
                 <form method="POST" action="{{ route('logout') }}" class="w-full">
                     @csrf
-                    <button type="submit" class="btn btn-primary btn-sm w-full opacity-70 hover:opacity-100"
+                    <button type="submit"
+                        class="btn bg-brand-600 hover:bg-brand-700 text-white border-none btn-sm w-full opacity-70 hover:opacity-100"
                         data-test="logout-button">
                         {{ __('Log out') }}
                     </button>
