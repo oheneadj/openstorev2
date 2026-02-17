@@ -1,30 +1,34 @@
-# Jewelry Manager (IMS)
+# OpenStores - The Operating System for Modern Retail
 
-A modern, responsive Inventory Management & Point of Sale (POS) system built with **Laravel Livewire** and **Alpine.js**. Designed for high-speed sales entry, customer management, and inventory tracking.
+OpenStores is a comprehensive, multi-tenant SaaS solution designed to streamline retail operations. From a lightning-fast Point of Sale (POS) to advanced inventory management and real-time analytics, OpenStores empowers independent retailers to compete with big-box giants.
 
 ![Status](https://img.shields.io/badge/status-active-success.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 ## 🚀 Key Features
 
-### 🛒 Point of Sale (POS)
-- **Fast Checkout Flow**: Optimized "Invoice Style" layout for quick data entry.
-- **Smart Payment Processing**:
-  - Automatically detects **Paid**, **Partial**, or **Credit** status based on amount entered.
-  - Reactive feedback shows remaining balance instantly.
-  - One-click "Full Payment" button.
-- **Visual Payment Selection**: Large, touch-friendly grid for Cash, Mobile Money, Card, and Bank Transfer.
-- **Product Search**: Instant search by Name or SKU with stock awareness.
+### 🛒 Modern Point of Sale (POS)
+- **High-Speed Checkout**: Optimized for minimal clicks and fast processing.
+- **Offline Capable**: Continue selling even when the internet goes down.
+- **Device Agnostic**: Works perfectly on iPads, Android tablets, and Desktops.
+- **Smart Payments**: Split payments, partial payments, and visual payment method selection.
+- **Barcode Integration**: Full support for USB and Bluetooth barcode scanners.
 
-### 👥 Customer Management
-- **Quick-Add Modal**: Create customers directly from the POS screen without leaving the flow.
-- **Duplicate Protection**: Smart detection of existing phone numbers prevents duplicates and offers to load the existing profile.
-- **Credit Tracking**: Integrated credit limits and balance tracking.
+### 📦 Advanced Inventory Management
+- **Real-time Tracking**: Inventory updates instantly across all registers.
+- **Low Stock Alerts**: Automated notifications when items need reordering.
+- **Product Variants**: Handle complex products with sizes, colors, and materials.
+- **Stock Valuation**: Real-time view of your inventory assets.
 
-### 📱 User Interface
-- **Mobile First**: Fully responsive design with robust mobile usage (sidebar, touch targets).
-- **FlyonUI & Tailwind**: Premium, clean aesthetic with dark mode support basics.
-- **Real-time**: Powered by Livewire & Alpine.js for a SPA-like feel without the complexity.
+### 📊 Analytics & Reporting
+- **Live Dashboard**: View sales, profit, and top products in real-time.
+- **Sales Reports**: Detailed daily, weekly, and monthly performance breakdowns.
+- **Employee Performance**: Track sales by staff member to incentivize growth.
+
+### 🏢 Multi-Business Architecture
+- **SaaS Ready**: Built from the ground up for multi-tenancy.
+- **Business Switching**: Users can manage multiple separate businesses from a single account.
+- **Role-Based Access**: Granular permissions for Owners, Managers, and Cashiers.
 
 ---
 
@@ -34,7 +38,7 @@ A modern, responsive Inventory Management & Point of Sale (POS) system built wit
 - **Frontend**: Blade Components + Livewire 3
 - **Interactivity**: Alpine.js v3
 - **Styling**: Tailwind CSS + FlyonUI
-- **Database**: MySQL / SQLite
+- **Database**: MySQL
 - **Testing**: Pest / PHPUnit
 
 ---
@@ -45,15 +49,16 @@ A modern, responsive Inventory Management & Point of Sale (POS) system built wit
 - PHP >= 8.2
 - Composer
 - Node.js & NPM
+- MySQL 8.0+
 
 ### Setup Steps
 
 1.  **Clone the repository**
     ```bash
-    git clone https://github.com/yourusername/ims.git
-    cd ims
+    git clone https://github.com/oheneadj/openstorev2.git
+    cd openstores
     ```
-`
+
 2.  **Install PHP Dependencies**
     ```bash
     composer install
@@ -88,7 +93,7 @@ A modern, responsive Inventory Management & Point of Sale (POS) system built wit
 
 ## 🧪 Testing
 
-The application includes a comprehensive test suite covering authentication, dashboard, and core features.
+The application includes a comprehensive test suite covering authentication, multi-tenancy isolation, and core features.
 
 To run tests:
 ```bash
@@ -97,16 +102,9 @@ php artisan test
 
 ---
 
-## 📂 Project Structure
-
-- `app/Livewire/`: Contains all dynamic components (Sales, Dashboard, etc.).
-- `resources/views/livewire/`: Blade templates for the components.
-- `app/Enums/`: Standardized Enums for Payment Methods and Statuses.
-- `tests/Feature/`: Feature tests for core flows.
-
----
-
 ## 🤝 Contributing
+
+We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for more details.
 
 1.  Fork the repository.
 2.  Create your feature branch (`git checkout -b feature/AmazingFeature`).
