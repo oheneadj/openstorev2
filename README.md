@@ -1,3 +1,7 @@
+<a href="https://openstores.com">
+  <img src="public/openstores%20logo.png" alt="OpenStores Logo" width="120" height="auto" />
+</a>
+
 # OpenStores - The Operating System for Modern Retail
 
 OpenStores is a comprehensive, multi-tenant SaaS solution designed to streamline retail operations. From a lightning-fast Point of Sale (POS) to advanced inventory management and real-time analytics, OpenStores empowers independent retailers to compete with big-box giants.
@@ -29,6 +33,14 @@ OpenStores is a comprehensive, multi-tenant SaaS solution designed to streamline
 - **SaaS Ready**: Built from the ground up for multi-tenancy.
 - **Business Switching**: Users can manage multiple separate businesses from a single account.
 - **Role-Based Access**: Granular permissions for Owners, Managers, and Cashiers.
+
+---
+
+## 📸 Screenshots
+
+| Business Dashboard | Admin Dashboard |
+|:---:|:---:|
+| <img src="public/business.png" alt="Business Dashboard" width="400" /> | <img src="public/admin.png" alt="Admin Dashboard" width="400" /> |
 
 ---
 
